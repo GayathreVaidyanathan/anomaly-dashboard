@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+/* ── Base ──────────────────────────────────────────────────────────────────── */
+html,
+body,
+[class*="css"] {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.stApp {
+    background: #0a0a0f;
+    color: #e8e4dc;
+}
+
+/* ── Sidebar ───────────────────────────────────────────────────────────────── */
+section[data-testid="stSidebar"] {
+    background: #13131a;
+    border-right: 1px solid #1e1e2a;
+}
+
+/* ── Hero ──────────────────────────────────────────────────────────────────── */
+.hero-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 3.2rem;
+    font-weight: 700;
+    letter-spacing: -2px;
+    line-height: 1.05;
+    background: linear-gradient(135deg, #00ff88 0%, #00ccff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.2rem;
+}
+
+.hero-sub {
+    font-size: 1.0rem;
+    font-weight: 300;
+    color: #666;
+    letter-spacing: 0.04em;
+    margin-bottom: 2rem;
+}
+
+/* ── Stat cards ────────────────────────────────────────────────────────────── */
+.stat-card {
+    background: #13131a;
+    border: 1px solid #1e1e2a;
+    border-radius: 12px;
+    padding: 1.2rem 1.5rem;
+    text-align: center;
+    transition: border-color 0.2s;
+}
+
+.stat-card:hover {
+    border-color: #00ff88;
+}
+
+.stat-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #555;
+    margin-bottom: 0.4rem;
+}
+
+.stat-value {
+    font-family: 'Space Mono', monospace;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #00ff88;
+}
+
+.stat-value.critical {
+    color: #ff4444;
+}
+
+.stat-value.warning {
+    color: #f5c842;
+}
+
+/* ── Section headers ───────────────────────────────────────────────────────── */
+.section-header {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #e8e4dc;
+    border-left: 3px solid #00ff88;
+    padding-left: 0.8rem;
+    margin: 2rem 0 1rem 0;
+}
+
+/* ── Alert cards ───────────────────────────────────────────────────────────── */
+.alert-card {
+    background: #13131a;
+    border-radius: 10px;
+    padding: 0.9rem 1.2rem;
+    margin-bottom: 0.5rem;
+    border-left: 4px solid #00ff88;
+    font-size: 0.88rem;
+    color: #aaa;
+}
+
+.alert-card.critical {
+    border-left-color: #ff4444;
+    background: #1a1010;
+}
+
+.alert-card.warning {
+    border-left-color: #f5c842;
+    background: #1a1a10;
+}
+
+.alert-card.info {
+    border-left-color: #6ec6f5;
+    background: #10131a;
+}
+
+.alert-time {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.75rem;
+    color: #444;
+    margin-bottom: 0.2rem;
+}
+
+/* ── Health bar ────────────────────────────────────────────────────────────── */
+.health-bar-wrap {
+    background: #1e1e2a;
+    border-radius: 999px;
+    height: 10px;
+    overflow: hidden;
+    margin-top: 0.4rem;
+}
+
+.health-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #ff4444 0%, #f5c842 50%, #00ff88 100%);
+    transition: width 0.5s ease;
+}
+
+/* ── Tabs ──────────────────────────────────────────────────────────────────── */
+.stTabs [data-baseweb="tab-list"] {
+    background: #13131a;
+    border-radius: 8px;
+    gap: 4px;
+    padding: 4px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 6px;
+    color: #666;
+    font-size: 0.88rem;
+}
+
+.stTabs [aria-selected="true"] {
+    background: #00ff88 !important;
+    color: #0a0a0f !important;
+    font-weight: 600;
+}
+
+/* ── Divider ───────────────────────────────────────────────────────────────── */
+hr {
+    border-color: #1e1e2a;
+}
+
+/* ── Scrollbar ─────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #13131a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1e1e2a;
+    border-radius: 3px;
+}
